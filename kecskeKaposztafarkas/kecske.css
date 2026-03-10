@@ -1,0 +1,38 @@
+main{
+    display: grid;
+    grid-template-columns: 200px auto 200px;
+    grid-template-areas:"h h h"
+                        "b a j"
+                        "f f f";
+    gap: 20px;
+
+}
+header{
+    grid-area: h;
+
+}
+footer{
+    grid-area: f;
+}
+article{
+    grid-area: a;
+
+}
+
+#bal{
+    grid-area: b;
+}
+#job{
+    grid-area: j;
+}
+
+img{
+    width: 70px;
+
+}
+#csonak{
+    background-image: url(kepek/csonak.jpg);
+    height: 400px;
+    background-position: left;
+    background-repeat: no-repeat;
+}
